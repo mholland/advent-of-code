@@ -90,17 +90,3 @@ public sealed class Day04(ITestOutputHelper output) : TestBase(output)
         return newGrid;
     }
 }
-
-public static class PosExtensions
-{
-    extension(Pos p)
-    {
-        public Pos Add(Pos other) => (p.X + other.X, p.Y + other.Y);
-        public Pos[] Adjacent() => 
-        [
-            p.Add((-1, -1)), p.Add((0, -1)), p.Add((1, -1)),
-            p.Add((-1, 0)), p.Add((1, 0)),
-            p.Add((-1, 1)), p.Add((0, 1)), p.Add((1, 1))
-        ];
-    }
-}
