@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-
 namespace AdventOfCode.Day03;
 
 public sealed class Day03(ITestOutputHelper output) : TestBase(output)
@@ -50,8 +48,8 @@ public sealed class Day03(ITestOutputHelper output) : TestBase(output)
 
         var squares = 0;
 
-        for (var y = 0; y < maxY; y++)
-            for (var x = 0; x < maxX; x++)
+        for (var y = 0; y < maxY - 1; y++)
+            for (var x = 0; x < maxX - 1; x++)
             {
                 for (Pos p = (x + 1, y + 1); p.X < maxX && p.Y < maxY; p = p.Add((1, 1)))
                 {
